@@ -1,7 +1,3 @@
-
-====
-[![Build Status](https://travis-ci.org/BaiduPS/tera.svg)](https://travis-ci.org/BaiduPS/tera)
-
 Copyright 2015, Baidu.com, Inc.
 
 #Overview
