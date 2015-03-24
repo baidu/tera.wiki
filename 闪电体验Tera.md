@@ -20,32 +20,42 @@
 ## 体验开始！
 ### 尝试通过teracli来初步体验Tera
 如果启动正常，尝试执行:
+
 `./teracli show`
+
 如出现下图，即表示启动成功
 
 ### 列举些常用命令
 查看更详细的表格信息：
+
 `./teracli showx`
 
 查看当前有哪些存活的tabletnode:
+
 `./teracli showts`
 
 查看更详细的tabletnode信息：
+
 `./teracli showtsx`
 
 新建一个表格hello:
+
 `./teracli create hello`
 
 写入一条数据：
+
 `./teracli put hello row_first ":" value`
 
 读出一条数据：
+
 `./teracli get hello row_first ":"`
 
 卸载表格：
+
 `./teracli disable hello`
 
 删除表格：
+
 `./teracli drop hello`
 
 ## 写在最后
