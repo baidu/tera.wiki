@@ -1,3 +1,6 @@
+通过OneBox体验Tera
+=====
+
 为了最快速度体验Tera, Tera提供一个OneBox方式布署，利用本地存储代替DFS，单机多进程运行master、tabletnode。此模式下可正常使用tera的全部功能，包括（不限于）：
 * 表格新建、载入、卸载、schema修改、删除等
 * 数据写入、删除、随机读、顺序读等、多版本控制等
@@ -9,8 +12,11 @@
 * **拥有一个zookeeper环境**（单机即可）
 
 ## 准备工作
-1. 在zk上创建一个Tera根节点，其下增加4个子节点：**root_table，master-lock，ts，kick**，成功后如下图所示：
-2. 将编译生成的tera_main, teracli两个二进制文件放入example/onebox/bin下，此目录下应有如下文件：
+1. 在zk上创建一个Tera根节点，其下增加4个子节点：**root_table，master-lock，ts，kick**：
+
+![zk_node](https://github.com/BaiduPS/tera/blob/master/resources/images/onebox_zk_node.png)
+
+2. 将编译生成的tera_main, teracli两个二进制文件放入example/onebox/bin.
 3. 修改配置文件example/onebox/conf/tera.flag，将上文建立的zk节点信息填入对应项，其余项可暂时不变。
 
 ## 启动、停止Tera
@@ -23,24 +29,32 @@
 
 `./teracli show`
 
-如出现下图，即表示启动成功
+![onebox_show](https://github.com/BaiduPS/tera/blob/master/resources/images/onebox_show.png)
 
 ### 列举些常用命令
 查看更详细的表格信息：
 
 `./teracli showx`
 
+![onebox_showx](https://github.com/BaiduPS/tera/blob/master/resources/images/onebox_showx.png)
+
 查看当前有哪些存活的tabletnode:
 
 `./teracli showts`
+
+![onebox_showts](https://github.com/BaiduPS/tera/blob/master/resources/images/onebox_showts.png)
 
 查看更详细的tabletnode信息：
 
 `./teracli showtsx`
 
+![onebox_showtsx](https://github.com/BaiduPS/tera/blob/master/resources/images/onebox_showtsx.png)
+
 新建一个表格hello:
 
 `./teracli create hello`
+
+![onebox_create_table](https://github.com/BaiduPS/tera/blob/master/resources/images/onebox_create_table.png)
 
 写入一条数据：
 
