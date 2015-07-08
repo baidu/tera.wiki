@@ -7,7 +7,7 @@ create 名为 hello 的表格，包含一个LG：lg_1，lg_1 中有一个CF：cf
 lg_1 设置为无压缩、flash存储、block大小为 8K
 
     tera::TableDescriptor table_desc("hello");
-    tera::LocalityGroupDescriptor* lg_desc = table_desc->AddLocalityGroup(“lg_1”);
+    tera::LocalityGroupDescriptor* lg_desc = table_desc.AddLocalityGroup(“lg_1”);
     lg_desc->SetCompress(tera::kNoneCompress);
     lg_desc->SetStore(tera::kInFlash);
     lg_desc->SetBlockSize(8);
@@ -22,7 +22,7 @@ disable / enable / delete 表格
 
 获取表格描述符
 
-    tera::TableDescriptor hello_desc = client->GetTableDescriptor("hello", &error_code);
+    tera::TableDescriptor* hello_desc = client->GetTableDescriptor("hello", &error_code);
     ...
     delete hello_desc;    // 注意清理内存
 
