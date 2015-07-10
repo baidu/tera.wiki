@@ -11,7 +11,7 @@ lg_1 设置为无压缩、flash存储、block大小为 8K
     lg_desc->SetCompress(tera::kNoneCompress);
     lg_desc->SetStore(tera::kInFlash);
     lg_desc->SetBlockSize(8);
-    tera::ColumnFamilyDescriptor* cf_t = table_desc->AddColumnFamily("cf_11", "lg_1");
+    tera::ColumnFamilyDescriptor* cf_t = table_desc.AddColumnFamily("cf_11", "lg_1");
     client->CreateTable(table_desc, &error_code)
 
 disable / enable / delete 表格
