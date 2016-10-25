@@ -43,6 +43,7 @@ Tera构建手册
 ========
 
 1. 编辑depends.mk
+
 1.1. 在以下变量的=右边填上对应软件的安装路径
   SOFA_PBRPC_PREFIX=
   PROTOBUF_PREFIX=
