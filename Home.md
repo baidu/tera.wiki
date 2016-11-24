@@ -1,4 +1,4 @@
-[Tera - 分布式表格系统](http://github.com/BaiduPS/tera)
+[Tera - 分布式表格系统](http://github.com/BaiduPS/tera) 
 =====
 Copyright 2015, Baidu.com, Inc.
 
